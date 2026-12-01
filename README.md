@@ -32,9 +32,8 @@ The main objective of this project is to explore how Machine Learning can be app
 Diabetes-Prediction-ML/
 │
 ├── README.md
-├── Diabetes_Prediction.ipynb
 ├── diabetes.csv
-
+├── Diabetes_Prediction.ipynb
 ```
 
 *Update the file structure according to your actual repository.*
